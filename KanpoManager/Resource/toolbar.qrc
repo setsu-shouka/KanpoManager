@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="Toolbar">
+    <file>exit.png</file>
+    <file>herbs.png</file>
+    <file>remedy.png</file>
+    <file>scroll.png</file>
+  </qresource>
+</RCC>
