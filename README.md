@@ -25,3 +25,6 @@ Built with **Python**, **PyQt5**, and **SQLite**.
 ## 📚 Background
 This app was developed to support a family-run traditional Chinese medicine clinic.  
 It was my first experience building a desktop application with a real-world use case.
+
+## 📄 License
+MIT License
