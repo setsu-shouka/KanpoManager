@@ -10,8 +10,7 @@ import traceback
 
 
 # line notify token
-# line_notify_token = 'OxLYsW3ySJ2kwe28LJCRvnH7NO1NSbdySD7GpW8sDWX'
-line_notify_token = 'BwxmSDjr6FgFuzmmLbIe4fcxg1cPCmeHWPLRVYmUQrF'
+line_notify_token = 'your_token'
 # sqlite
 conn = sqlite3.connect('clinic.sqlite')
 cursor = conn.cursor()
@@ -2509,3 +2508,4 @@ if __name__ == "__main__":
     ui_main.show()
 
     sys.exit(app.exec_())
+
